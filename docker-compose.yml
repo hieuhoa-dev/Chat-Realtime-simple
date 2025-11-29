@@ -1,0 +1,29 @@
+
+services:
+  server:
+    build:
+      context: ./server
+      dockerfile: server.dockerfile
+    container_name: server
+    ports:
+      - "8080:8080"
+    environment:
+      - PUSHER_APP_ID=2938402
+      - PUSHER_KEY=dca0668cd31492232c20
+      - PUSHER_SECRET=ba546f78c1b42ec71050
+      - PUSHER_CLUSTER=ap1
+    build:
+      context: ./web
+      dockerfile: web.dockerfile
+    container_name: web
+    ports:
+      - "3000:3000"
+    env_file: ./web/.env
+    depends_on:
+      - server
+    networks:
+    environment:
+      - NEXT_PUBLIC_PUSHER_KEY=dca0668cd31492232c20
+      - NEXT_PUBLIC_PUSHER_CLUSTER=ap1
+      - NEXT_PUBLIC_SERVER_URL=http://localhost:8080
+    driver: bridge

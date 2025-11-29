@@ -1,0 +1,51 @@
+# ---- Go Build ----
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Compiled object files
+*.o
+*.a
+*.out
+
+# Go build cache
+/go-build/
+**/go-build/
+
+# Module cache (optional — thường không cần push)
+/pkg/mod/
+
+# Vendor (nếu không commit vendor)
+/vendor/
+
+# ---- Env & Secrets ----
+.env
+*.env
+.env.*
+
+# ---- Logs ----
+*.log
+logs/
+debug.log
+
+# ---- IDE ----
+# VSCode
+.vscode/
+*.code-workspace
+
+# Goland / JetBrains
+.idea/
+*.iml
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Misc ----
+/dist/
+/tmp/
+/coverage.out

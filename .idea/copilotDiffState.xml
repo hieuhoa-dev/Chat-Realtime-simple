@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/docker-compose.yml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/docker-compose.yml" />
+              <option name="originalContent" value="&#10;services:&#10;  server:&#10;    build:&#10;      context: ./server&#10;      dockerfile: server.dockerfile&#10;    container_name: server&#10;    ports:&#10;      - &quot;8080:8080&quot;&#10;    env_file: ./server/.env&#10;    networks:&#10;      - chat-network&#10;&#10;  web:&#10;    build:&#10;      context: ./web&#10;      dockerfile: web.dockerfile&#10;    container_name: web&#10;    ports:&#10;      - &quot;3000:3000&quot;&#10;    env_file: ./web/.env&#10;    depends_on:&#10;      - server&#10;    networks:&#10;      - chat-network&#10;&#10;networks:&#10;  chat-network:&#10;    driver: bridge&#10;" />
+              <option name="updatedContent" value="&#10;services:&#10;  server:&#10;    build:&#10;      context: ./server&#10;      dockerfile: server.dockerfile&#10;    container_name: server&#10;    ports:&#10;      - &quot;8080:8080&quot;&#10;    environment:&#10;      - PUSHER_APP_ID=2938402&#10;      - PUSHER_KEY=dca0668cd31492232c20&#10;      - PUSHER_SECRET=ba546f78c1b42ec71050&#10;      - PUSHER_CLUSTER=ap1&#10;    networks:&#10;      - chat-network&#10;&#10;  web:&#10;    build:&#10;      context: ./web&#10;      dockerfile: web.dockerfile&#10;    container_name: web&#10;    ports:&#10;      - &quot;3000:3000&quot;&#10;    environment:&#10;      - NEXT_PUBLIC_PUSHER_KEY=dca0668cd31492232c20&#10;      - NEXT_PUBLIC_PUSHER_CLUSTER=ap1&#10;      - NEXT_PUBLIC_SERVER_URL=http://localhost:8080&#10;    depends_on:&#10;      - server&#10;    networks:&#10;      - chat-network&#10;&#10;networks:&#10;  chat-network:&#10;    driver: bridge&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/server/.env.example">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/server/.env.example" />
+              <option name="updatedContent" value="PUSHER_APP_ID=your_app_id&#10;PUSHER_KEY=your_pusher_key&#10;PUSHER_SECRET=your_pusher_secret&#10;PUSHER_CLUSTER=your_cluster" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/web/.env.example">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/web/.env.example" />
+              <option name="updatedContent" value="NEXT_PUBLIC_PUSHER_KEY=your_pusher_key&#10;NEXT_PUBLIC_PUSHER_CLUSTER=your_cluster&#10;NEXT_PUBLIC_SERVER_URL=http://localhost:8080" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
