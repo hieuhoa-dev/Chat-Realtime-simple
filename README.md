@@ -1,6 +1,6 @@
 # Chat Realtime Application Simple
 
-![Slack Clone ](./images/img.png)
+![Demo](./images/img.png)
 
 ## Techs tack
 
@@ -21,7 +21,6 @@
 > PUSHER_CLUSTER=
 > NEXT_PUBLIC_PUSHER_KEY=
 > NEXT_PUBLIC_PUSHER_CLUSTER=
-
 > ```
 
 > [!NOTE]
